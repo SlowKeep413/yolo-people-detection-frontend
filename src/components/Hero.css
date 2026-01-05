@@ -1,0 +1,27 @@
+.hero {
+  background: url("https://cdn.pixabay.com/photo/2017/02/23/09/28/drone-2094819_1280.jpg")
+    center/cover no-repeat;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-overlay {
+  background-color: rgba(0, 0, 50, 0.6);
+  padding: 3rem;
+  text-align: center;
+  border-radius: 20px;
+}
+
+.hero-overlay h1 {
+  font-size: 2.8rem;
+  color: #00bfff;
+  margin-bottom: 1rem;
+}
+
+.hero-overlay p {
+  font-size: 1.2rem;
+  color: #e0e0e0;
+}

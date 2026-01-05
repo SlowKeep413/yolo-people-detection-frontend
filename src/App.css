@@ -1,0 +1,64 @@
+/* frontend/src/App.css */
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #041027 0%, #071731 100%);
+  color: #e9f6ff;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 32px;
+  background: #001b33;
+  box-shadow: 0 3px 18px rgba(0,0,0,0.45);
+}
+
+.navbar .logo {
+  color: #00bfff;
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+
+/* Hero */
+.hero {
+  background: url('https://cdn.pixabay.com/photo/2017/02/23/09/28/drone-2094819_1280.jpg') center/cover no-repeat;
+  height: 36vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero .overlay {
+  background: rgba(0, 20, 40, 0.55);
+  padding: 28px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.hero h1 {
+  color: #00bfff;
+  margin: 0;
+}
+
+/* Center content */
+.main-container {
+  max-width: 1100px;
+  margin: -60px auto 60px;
+  padding: 12px;
+}
+
+/* smaller output video */
+video, img {
+  display: block;
+  max-width: 100%;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .main-container { padding: 12px; margin-top: -40px; }
+}
